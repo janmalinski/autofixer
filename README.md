@@ -1,29 +1,34 @@
-# Welcome to autfixer example screen👋
+# Autofixer
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Ekran produktu na telefon: tuleja wahacza LEMFÖRDER 43135 01. Aplikacja Expo i React Native, bez backendu i bez logowania. Treść, cena i zdjęcia są w lokalnym pliku JSON.
 
-## Get started
+## Uruchomienie
 
-1. Install dependencies
+```bash
+npm install
+npx expo start
+```
 
-   ```bash
-   npm install
-   ```
+IOS simulator
 
-2. Start the app
+```bash
+i
+```
 
-   ```bash
-   npx expo start
-   ```
+Android emulator
 
-3. Start the IOS simulator
+```bash
+a
+```
 
-   ```bash
-   i
-   ```
+W terminalu Metro naciśnij `i`, żeby otworzyć symulator iOS, albo `a`, żeby otworzyć emulator Androida.
 
-4. Start the Android emulator
+## Dane
 
-   ```bash
-   a
-   ```
+Przykładowy produkt jest w `src/features/product/model/product.json`.
+
+Sprawdzenie VIN działa lokalnie. Wynik jest symulacją i nie pochodzi z bazy pojazdów.
+
+## Zrzut sesji z narzedia AI
+
+historia-rozmowy.md zawiera moje prompty i odpowiedzi Claude Opus 4.8 High i Grok 4.7 High Fast.
