@@ -1,0 +1,144 @@
+{
+  "id": "4073143",
+  "name": "TULEJA WAHACZA PRZÓD POPRZECZNEGO 43135 01 LEMFÖRDER",
+  "brand": "LEMFÖRDER",
+  "series": "Standard",
+  "variantNumber": "4073143",
+  "articleNumber": "43135 01",
+  "price": 236.91,
+  "currency": "zł",
+  "inStock": true,
+  "shipping": "Wysyłka w 24h",
+  "delivery": "Tania dostawa od 16,00 zł",
+  "buyersCount": 90,
+  "rating": 4.9,
+  "reviewsCount": 20,
+  "breadcrumbs": ["Zawieszenia i amortyzatory", "Wahacze zawieszenia", "Tuleje wahaczy"],
+  "badges": [
+    { "type": "bestseller", "label": "najczęściej kupowane" },
+    { "type": "cheapest", "label": "najtańszy zamiennik" }
+  ],
+  "images": [
+    { "id": "photo", "kind": "photo" },
+    { "id": "diagram", "kind": "diagram" }
+  ],
+  "keyFeatures": [
+    {
+      "id": "1000062",
+      "label": "Szacowana żywotność*",
+      "value": "10 - 20 lat lub 100 - 200 tys. km",
+      "description": "Orientacyjny okres, przez jaki część może zachować właściwości przy prawidłowej eksploatacji. Zależy od stylu jazdy, warunków drogi i intensywności użytkowania.",
+      "score": 72
+    },
+    {
+      "id": "1000074",
+      "label": "Rekomendowany dla pojazdów użytkowanych w trudnych warunkach eksploatacji",
+      "value": "Nie",
+      "description": "Oznaczenie wskazujące, że element sprawdzi się przy intensywnym użytkowaniu, częstej jeździe z dużym obciążeniem oraz w wymagających warunkach terenowych.",
+      "score": 40
+    },
+    {
+      "id": "1000021",
+      "label": "Trwałość",
+      "value": "Porównywalna do OE",
+      "description": "Zdolność części do zachowania właściwości użytkowych przez okres eksploatacji. Wpływają na nią jakość materiałów, precyzja wykonania i warunki użytkowania.",
+      "score": 84
+    },
+    {
+      "id": "1000026",
+      "label": "Poziom tłumienia drgań",
+      "value": "Wysoki",
+      "description": "Skuteczność redukcji wibracji między elementami pojazdu. Odpowiednie tłumienie podnosi komfort jazdy i ogranicza hałas.",
+      "score": 92
+    },
+    {
+      "id": "1000023",
+      "label": "Styl jazdy",
+      "value": "Zrównoważony",
+      "description": "Sposób użytkowania pojazdu — dynamika przyspieszania, hamowania, trasy i warunki eksploatacji. Pomaga dobrać właściwą część.",
+      "score": 66
+    },
+    {
+      "id": "1000005",
+      "label": "Jakość wykonania OE/OEM (pierwszy montaż)",
+      "value": "Tak",
+      "description": "Produkt spełnia standardy jakościowe i techniczne części montowanych fabrycznie lub odpowiada ich specyfikacji.",
+      "score": 100
+    }
+  ],
+  "specGroups": [
+    {
+      "id": "autofixer",
+      "title": "Autorskie parametry produktu",
+      "subtitle": "Zebrane przez zespół Autofixer",
+      "source": "autofixer",
+      "rows": [
+        { "label": "Seria", "value": "Standard" },
+        { "label": "Jakość wykonania OE/OEM (pierwszy montaż)", "value": "Tak" },
+        { "label": "Styl jazdy", "value": "Zrównoważony" },
+        { "label": "Certyfikaty jakości producenta", "value": "IATF 16949, ISO 9001, ISO 14001" },
+        { "label": "Poziom tłumienia drgań", "value": "Wysoki" },
+        { "label": "Jakość wykonania", "value": "Porównywalna do OE" },
+        { "label": "Szacowana żywotność", "value": "10 - 20 lat lub 100 - 200 tys. km" }
+      ]
+    },
+    {
+      "id": "tecdoc",
+      "title": "Dane katalogowe (TecDoc)",
+      "subtitle": "Informacje techniczne od producenta i dostawców",
+      "source": "tecdoc",
+      "rows": [
+        { "label": "Numer artykułu", "value": "43135 01" },
+        { "label": "EAN", "value": "4047437534858" },
+        { "label": "Strona zabudowy", "value": "Oś przednia, z obu stron" },
+        { "label": "Rodzaj łożyskowania", "value": "Hydrołożysko" },
+        { "label": "Numer artykułu zalecanego dodatku", "value": "46278 01" },
+        { "label": "Numer wewnętrzny", "value": "4073143" }
+      ]
+    }
+  ],
+  "fitment": [
+    {
+      "brand": "BMW",
+      "models": ["X5 (G05)", "X5 (F95)", "X6 (G06 / F96)", "X7 (G07)"]
+    },
+    {
+      "brand": "ALPINA",
+      "models": []
+    }
+  ],
+  "oemCodes": [
+    { "brand": "BMW", "code": "31 10 6 893 551" },
+    { "brand": "BMW", "code": "6 893 551" },
+    { "brand": "BMW", "code": "6 893 550" },
+    { "brand": "BMW", "code": "31 10 6 893 550" },
+    { "brand": "BMW", "code": "31 10 6 893 549" },
+    { "brand": "BMW", "code": "6 893 549" }
+  ],
+  "brandAbout": "LEMFÖRDER to niemiecki producent części do układów kierowniczych i zawieszenia — wahaczy, tulei, sworzni i łączników stabilizatora. Dostarcza je zarówno jako zamienniki, jak i na pierwszy montaż, m.in. do Audi, BMW i Mercedes. Marka powstała w 1947 roku jako firma rodzinna Wilhelma i Jürgena Ulderupów. Każdy etap produkcji przechodzi kontrolę, żeby trwałość dorównywała częściom oryginalnym.",
+  "alternatives": [
+    {
+      "id": "meyle",
+      "brand": "MEYLE",
+      "number": "314 610 0052/HD",
+      "title": "Łożyskowanie, wahacz",
+      "price": 240.12,
+      "recommended": true,
+      "highlights": [
+        { "label": "Szacowana żywotność", "value": "10–20 lat / 150–250 tys. km" },
+        { "label": "Poziom tłumienia drgań", "value": "Wysoki" }
+      ]
+    }
+  ],
+  "benefits": [
+    { "icon": "shield", "title": "2 lata gwarancji", "text": "Pełna gwarancja producenta. Kupujesz bez ryzyka." },
+    { "icon": "box", "title": "100% nowe produkty", "text": "Wyłącznie nowe i fabrycznie zapakowane części." },
+    { "icon": "refresh", "title": "Łatwe zwroty", "text": "Masz 14 dni na zwrot bez zbędnych pytań." },
+    { "icon": "truck", "title": "Szybka wysyłka", "text": "Ponad 2 mln zrealizowanych zamówień." }
+  ],
+  "reviews": [
+    { "author": "Paweł", "text": "Produkt najwyższej jakości, polecam.", "rating": 5, "date": "11.12.2026" },
+    { "author": "Mariusz", "text": "Wszystko pasuje, Audi A5 3.0 TDI quattro 2008r.", "rating": 5, "date": "10.12.2026" },
+    { "author": "Marek", "text": "Szybka dostawa, towar dobrze zapakowany. Cena atrakcyjna.", "rating": 5, "date": "10.12.2026" }
+  ]
+}
