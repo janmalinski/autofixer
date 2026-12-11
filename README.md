@@ -9,18 +9,6 @@ npm install
 npx expo start
 ```
 
-IOS simulator
-
-```bash
-i
-```
-
-Android emulator
-
-```bash
-a
-```
-
 W terminalu Metro naciśnij `i`, żeby otworzyć symulator iOS, albo `a`, żeby otworzyć emulator Androida.
 
 ## Dane
